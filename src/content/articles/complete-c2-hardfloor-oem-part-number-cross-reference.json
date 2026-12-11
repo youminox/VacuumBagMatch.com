@@ -1,0 +1,137 @@
+{
+  "slug": "complete-c2-hardfloor-oem-part-number-cross-reference",
+  "type": "informational",
+  "cluster": "miele-vacuum-bags",
+  "title": "Miele Complete C2 Hard Floor OEM Bag Part Number Cross-Reference",
+  "metaDescription": "Complete manufacturer part-number chart for the Miele Complete C2 Hard Floor: verify Type GN (10123210), compatible filter kits, and legacy-to-current.",
+  "primaryKeyword": "miele complete c2 hard floor oem bag part number cross reference",
+  "secondaryKeywords": [
+    "miele complete c2 hard floor type gn (10123210)",
+    "blue collar",
+    "fjm red collar compatibility",
+    "miele model plate guide"
+  ],
+  "searchIntentSummary": "Cross-reference legacy and current OEM bag part numbers against manufacturer documentation. (Miele Complete C2 Hard Floor — Type GN (10123210)).",
+  "amazonProductFocus": "Miele Complete C2 Hard Floor — Type GN (10123210) Replacements",
+  "oemSpecBadge": {
+    "brand": "Miele",
+    "oemCode": "Type GN (10123210) / Type FJM (10123220) / Type U (10123230)",
+    "collarSpec": "Color-coded spring-loaded plastic hygiene collar",
+    "fitClass": "Canister & Upright AirClean 3D"
+  },
+  "publishedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "readTime": "5 min read",
+  "wordCount": 1147,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Manufacturer parts documentation maps the Miele Complete C2 Hard Floor directly to Type GN (10123210) / Type FJM (10123220) / Type U (10123230) (Color-coded spring-loaded plastic hygiene collar (Blue GN, Red FJM, Green U), 4.5 L (GN) / 3.5 L (FJM) nominal volume). Cross-referencing your chassis serial prefix prevents confusion between legacy paper part numbers and current multi-layer synthetic HEPA revisions.",
+  "sections": [
+    {
+      "id": "section-1-identification",
+      "heading": "Official Miele Complete C2 Hard Floor OEM Bag & Filter Part Number Chart",
+      "paragraphs": [
+        "Many vacuum owners order the wrong replacement bag simply because they search the series badge printed across the top hood instead of the full technical model string. On the Miele Complete C2 Hard Floor, the authoritative identifier sits on the silver rating plate on the underside of the canister chassis between the rear caster wheels (or behind the upright handle spine on Dynamic U1). Write down every letter and digit—including any 3-digit manufacturer prefix or trailing revision letters—because two machines sold under the same family banner frequently take different collar mounts.",
+        "Once you have the exact rating-plate string in front of you, cross-check it against the Type GN (10123210) / Type FJM (10123220) / Type U (10123230) specification. Genuine bags built for this chassis feature a Color-coded spring-loaded plastic hygiene collar (Blue GN, Red FJM, Green U) engineered for 4.5 L (GN) / 3.5 L (FJM) capacity. Taking half a minute to read that chassis plate saves the hassle of returning an opened box and ensures your vacuum retains factory airflow and allergen containment."
+      ],
+      "bullets": [
+        "Primary Plate Location: silver rating plate on the underside of the canister chassis between the rear caster wheels (or behind the upright handle spine on Dynamic U1).",
+        "Verified Bag Code: Type GN (10123210) / Type FJM (10123220) / Type U (10123230).",
+        "Collar Architecture: Color-coded spring-loaded plastic hygiene collar (Blue GN, Red FJM, Green U).",
+        "Secondary Maintenance: Super AirClean & pre-motor foam cutout included in OEM boxes."
+      ]
+    },
+    {
+      "id": "section-2-collar-fit",
+      "heading": "Legacy Paper Codes vs Modern HEPA Synthetic Revisions",
+      "paragraphs": [
+        "The single most common source of bag-fitting frustration is look-alike packaging. Blue-collar GN (4.5 L) and Red-collar FJM (3.5 L) share a similar outline, yet their collar tab offsets and chamber depths differ; seating an FJM collar in a GN holder lets fine dust leak past the intake flange. Even when two bags share nearly identical outer pouch dimensions, subtle changes in collar tab angles, inlet port diameters, or plastic slide thickness keep the collar from seating squarely on the vacuum's internal intake tube.",
+        "When a collar sits crooked by even two millimeters, high-velocity suction draws fine talcum-sized dust straight around the rim and coats the pre-motor filter. Over several cleaning cycles, that bypass dust raises motor operating temperatures, reduces carpet agitation suction, and introduces a burnt or musty smell into the exhaust stream. Checking the collar color, tab cutout, and gasket snugness before closing the lid eliminates that risk entirely."
+      ],
+      "callout": {
+        "label": "Compatibility Check",
+        "text": "Blue-collar GN (4.5 L) and Red-collar FJM (3.5 L) share a similar outline, yet their collar tab offsets and chamber depths differ; seating an FJM collar in a GN holder lets fine dust leak past the intake flange."
+      }
+    },
+    {
+      "id": "section-3-specs-and-cost",
+      "heading": "Verifying Third-Party Cross-Reference Claims Without Guesswork",
+      "paragraphs": [
+        "Understanding bag economics helps you avoid overpaying at local big-box counters while still protecting your Miele Complete C2 Hard Floor. Standard retail starter packs (3 to 6 bags) commonly land near $5.74 per bag, whereas factory XL boxes (8 to 10 bags) reduce genuine OEM spend to roughly $4.74 per bag. Verified 5-layer melt-blown synthetic compatible 16-packs bring per-bag costs down near $1.56—cutting annual spend by more than half for heavy-shedding pet homes.",
+        "Never judge value solely by raw bag count, however. A thin 2-ply paper bag loses airflow once fine dust plugs its surface pores at 40% volume, forcing you to throw away half-empty bags twice as often. Synthetic fleece bags maintain open air channels up to 85%–90% fill, delivering lower cost per liter of debris collected and fewer filter changes (Super AirClean & pre-motor foam cutout included in OEM boxes)."
+      ],
+      "table": {
+        "caption": "Miele Complete C2 Hard Floor Technical Specification & Pack-Cost Reference",
+        "headers": [
+          "Parameter / Pack Tier",
+          "Verified Specification",
+          "Typical Rate / Interval",
+          "Practical Takeaway"
+        ],
+        "rows": [
+          [
+            "Exact OEM Reference",
+            "Type GN (10123210) / Type FJM (10123220) / Type U (10123230)",
+            "4.5 L (GN) / 3.5 L (FJM)",
+            "Match rating plate before buying"
+          ],
+          [
+            "Collar & Seal Style",
+            "Color-coded spring-loaded plastic hygiene collar (Blue GN, Red FJM, Green U)",
+            "Flush lock fit",
+            "Prevents fine dust motor bypass"
+          ],
+          [
+            "OEM Starter Pack (4–6)",
+            "Genuine factory media",
+            "~$5.74/bag",
+            "Best for testing fit or light use"
+          ],
+          [
+            "OEM Value XL Box (8–10)",
+            "Genuine + matched filters",
+            "~$4.74/bag",
+            "Best 100% factory annual value"
+          ],
+          [
+            "5-Layer Synthetic 16-Pack",
+            "Melt-blown HEPA compatible",
+            "~$1.56/bag",
+            "Lowest $/bag for pets & heavy use"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "section-4-care-and-checks",
+      "heading": "How Pack Sizing Changes True Cost Per Bag",
+      "paragraphs": [
+        "Good installation habits add years to your vacuum motor. Whenever you open the Miele Complete C2 Hard Floor chamber, wipe the intake lip with a dry microfiber cloth so trapped hair or grit never wedges beneath the new gasket. Slide the Color-coded spring-loaded plastic hygiene collar (Blue GN, Red FJM, Green U) fully down into its retaining slot until it clicks or stops cleanly, unfold the pleated corners slightly so the bag inflates evenly without pinching against the lid hinge, and verify that the bag door latches with light, even pressure.",
+        "Keep your spare multipack box stored flat in a dry interior closet rather than a humid garage or basement. Excess moisture softens cardboard collars and can weaken adhesive seals over time, whereas dry-stored synthetic HEPA bags retain full filtration efficiency and dimensional precision for five years or longer."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How can I confirm Type GN (10123210) / Type FJM (10123220) / Type U (10123230) fits my exact Miele Complete C2 Hard Floor model?",
+      "answer": "Check the silver or white rating label on the silver rating plate on the underside of the canister chassis between the rear caster wheels (or behind the upright handle spine on Dynamic U1) and verify the exact sub-model code against Type GN (10123210) / Type FJM (10123220) / Type U (10123230). Also compare your current bag's collar shape (Color-coded spring-loaded plastic hygiene collar (Blue GN, Red FJM, Green U)) before breaking the seal on a new multipack."
+    },
+    {
+      "question": "Can I reuse or empty a Miele Complete C2 Hard Floor vacuum bag to save money?",
+      "answer": "No. Disposable synthetic and paper vacuum bags trap sub-micron dust deep inside their microscopic fiber web—shaking debris out leaves those pores clogged, restricts motor cooling airflow, and releases a concentrated cloud of allergens back into your room. Buying 8-pack or 16-pack boxes is a far safer way to lower per-bag cost."
+    },
+    {
+      "question": "How often should I replace the pre-motor filter on my Miele Complete C2 Hard Floor?",
+      "answer": "Inspect the pre-motor filter every time you finish a 4-pack of bags and replace it every 4 to 8 bag changes (or sooner if you ever experienced a collar dust leak). Clean pre-motor filtration keeps motor temperatures safe and suction strong."
+    }
+  ],
+  "relatedSlugs": [
+    "complete-c3-alize-oem-vs-compatible-bags-review",
+    "complete-c3-brilliant-oem-vs-compatible-bags-review",
+    "complete-c2-limited-oem-part-number-cross-reference",
+    "classic-c1-pure-suction-oem-part-number-cross-reference"
+  ]
+}

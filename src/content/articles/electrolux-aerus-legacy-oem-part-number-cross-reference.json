@@ -1,0 +1,137 @@
+{
+  "slug": "electrolux-aerus-legacy-oem-part-number-cross-reference",
+  "type": "informational",
+  "cluster": "kirby-rainbow-filterqueen-classic",
+  "title": "Aerus Legacy Canister OEM Bag Part Number Cross-Reference",
+  "metaDescription": "Complete manufacturer part-number chart for the Aerus Legacy Canister: verify Style C (805 4-Ply), compatible filter kits, and legacy-to-current code changes.",
+  "primaryKeyword": "aerus legacy canister oem bag part number cross reference",
+  "secondaryKeywords": [
+    "aerus legacy canister style c (805 4-ply)",
+    "self-sealing flap collar",
+    "style r blue compatibility",
+    "kirby / electrolux model plate guide"
+  ],
+  "searchIntentSummary": "Cross-reference legacy and current OEM bag part numbers against manufacturer documentation. (Aerus Legacy Canister — Style C (805 4-Ply)).",
+  "amazonProductFocus": "Aerus Legacy Canister — Style C (805 4-Ply) Replacements",
+  "oemSpecBadge": {
+    "brand": "Kirby / Electrolux / Aerus",
+    "oemCode": "Kirby 204814 (F-Style / Twist Universal)",
+    "collarSpec": "Dual-fit F-Style wing + Twist ring plastic colla",
+    "fitClass": "Heritage Metal & Classic Canisters"
+  },
+  "publishedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "readTime": "5 min read",
+  "wordCount": 1120,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Manufacturer parts documentation maps the Aerus Legacy Canister directly to Kirby 204814 (F-Style / Twist Universal) · Aerus Style C (805) / Style R (Dual-fit F-Style wing + Twist ring plastic collar (Kirby) or 4-ply flap seal (Style C), 3.5 L – 7.5 L nominal volume). Cross-referencing your chassis serial prefix prevents confusion between legacy paper part numbers and current multi-layer synthetic HEPA revisions.",
+  "sections": [
+    {
+      "id": "section-1-identification",
+      "heading": "Official Aerus Legacy Canister OEM Bag & Filter Part Number Chart",
+      "paragraphs": [
+        "Many vacuum owners order the wrong replacement bag simply because they search the series badge printed across the top hood instead of the full technical model string. On the Aerus Legacy Canister, the authoritative identifier sits on the cast-aluminum fan housing side engraving (Kirby) or stamped metal plate under the canister tank (Electrolux/Aerus). Write down every letter and digit—including any 3-digit manufacturer prefix or trailing revision letters—because two machines sold under the same family banner frequently take different collar mounts.",
+        "Once you have the exact rating-plate string in front of you, cross-check it against the Kirby 204814 (F-Style / Twist Universal) · Aerus Style C (805) / Style R specification. Genuine bags built for this chassis feature a Dual-fit F-Style wing + Twist ring plastic collar (Kirby) or 4-ply flap seal (Style C) engineered for 3.5 L – 7.5 L capacity. Taking half a minute to read that chassis plate saves the hassle of returning an opened box and ensures your vacuum retains factory airflow and allergen containment."
+      ],
+      "bullets": [
+        "Primary Plate Location: cast-aluminum fan housing side engraving (Kirby) or stamped metal plate under the canister tank (Electrolux/Aerus).",
+        "Verified Bag Code: Kirby 204814 (F-Style / Twist Universal) · Aerus Style C (805) / Style R.",
+        "Collar Architecture: Dual-fit F-Style wing + Twist ring plastic collar (Kirby) or 4-ply flap seal (Style C).",
+        "Secondary Maintenance: Outer textile Emtor cloth bag + Micron Magic HEPA inner liner."
+      ]
+    },
+    {
+      "id": "section-2-collar-fit",
+      "heading": "Legacy Paper Codes vs Modern HEPA Synthetic Revisions",
+      "paragraphs": [
+        "The single most common source of bag-fitting frustration is look-alike packaging. Kirby Avalir and Sentria use F-Style side locking tabs while Generation G3–G6 use Twist-Style collars; genuine 204814 Universal bags fit both, whereas cheap single-style generics fail to latch. Even when two bags share nearly identical outer pouch dimensions, subtle changes in collar tab angles, inlet port diameters, or plastic slide thickness keep the collar from seating squarely on the vacuum's internal intake tube.",
+        "When a collar sits crooked by even two millimeters, high-velocity suction draws fine talcum-sized dust straight around the rim and coats the pre-motor filter. Over several cleaning cycles, that bypass dust raises motor operating temperatures, reduces carpet agitation suction, and introduces a burnt or musty smell into the exhaust stream. Checking the collar color, tab cutout, and gasket snugness before closing the lid eliminates that risk entirely."
+      ],
+      "callout": {
+        "label": "Compatibility Check",
+        "text": "Kirby Avalir and Sentria use F-Style side locking tabs while Generation G3–G6 use Twist-Style collars; genuine 204814 Universal bags fit both, whereas cheap single-style generics fail to latch."
+      }
+    },
+    {
+      "id": "section-3-specs-and-cost",
+      "heading": "Verifying Third-Party Cross-Reference Claims Without Guesswork",
+      "paragraphs": [
+        "Understanding bag economics helps you avoid overpaying at local big-box counters while still protecting your Aerus Legacy Canister. Standard retail starter packs (3 to 6 bags) commonly land near $6.25 per bag, whereas factory XL boxes (8 to 10 bags) reduce genuine OEM spend to roughly $5.49 per bag. Verified 5-layer melt-blown synthetic compatible 16-packs bring per-bag costs down near $1.66—cutting annual spend by more than half for heavy-shedding pet homes.",
+        "Never judge value solely by raw bag count, however. A thin 2-ply paper bag loses airflow once fine dust plugs its surface pores at 40% volume, forcing you to throw away half-empty bags twice as often. Synthetic fleece bags maintain open air channels up to 85%–90% fill, delivering lower cost per liter of debris collected and fewer filter changes (Outer textile Emtor cloth bag + Micron Magic HEPA inner liner)."
+      ],
+      "table": {
+        "caption": "Aerus Legacy Canister Technical Specification & Pack-Cost Reference",
+        "headers": [
+          "Parameter / Pack Tier",
+          "Verified Specification",
+          "Typical Rate / Interval",
+          "Practical Takeaway"
+        ],
+        "rows": [
+          [
+            "Exact OEM Reference",
+            "Kirby 204814 (F-Style / Twist Universal) · Aerus Style C (805) / Style R",
+            "3.5 L – 7.5 L",
+            "Match rating plate before buying"
+          ],
+          [
+            "Collar & Seal Style",
+            "Dual-fit F-Style wing + Twist ring plastic collar (Kirby) or 4-ply flap seal (Style C)",
+            "Flush lock fit",
+            "Prevents fine dust motor bypass"
+          ],
+          [
+            "OEM Starter Pack (4–6)",
+            "Genuine factory media",
+            "~$6.25/bag",
+            "Best for testing fit or light use"
+          ],
+          [
+            "OEM Value XL Box (8–10)",
+            "Genuine + matched filters",
+            "~$5.49/bag",
+            "Best 100% factory annual value"
+          ],
+          [
+            "5-Layer Synthetic 16-Pack",
+            "Melt-blown HEPA compatible",
+            "~$1.66/bag",
+            "Lowest $/bag for pets & heavy use"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "section-4-care-and-checks",
+      "heading": "How Pack Sizing Changes True Cost Per Bag",
+      "paragraphs": [
+        "Good installation habits add years to your vacuum motor. Whenever you open the Aerus Legacy Canister chamber, wipe the intake lip with a dry microfiber cloth so trapped hair or grit never wedges beneath the new gasket. Slide the Dual-fit F-Style wing + Twist ring plastic collar (Kirby) or 4-ply flap seal (Style C) fully down into its retaining slot until it clicks or stops cleanly, unfold the pleated corners slightly so the bag inflates evenly without pinching against the lid hinge, and verify that the bag door latches with light, even pressure.",
+        "Keep your spare multipack box stored flat in a dry interior closet rather than a humid garage or basement. Excess moisture softens cardboard collars and can weaken adhesive seals over time, whereas dry-stored synthetic HEPA bags retain full filtration efficiency and dimensional precision for five years or longer."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How can I confirm Kirby 204814 (F-Style / Twist Universal) · Aerus Style C (805) / Style R fits my exact Aerus Legacy Canister model?",
+      "answer": "Check the silver or white rating label on the cast-aluminum fan housing side engraving (Kirby) or stamped metal plate under the canister tank (Electrolux/Aerus) and verify the exact sub-model code against Kirby 204814 (F-Style / Twist Universal) · Aerus Style C (805) / Style R. Also compare your current bag's collar shape (Dual-fit F-Style wing + Twist ring plastic collar (Kirby) or 4-ply flap seal (Style C)) before breaking the seal on a new multipack."
+    },
+    {
+      "question": "Can I reuse or empty a Aerus Legacy Canister vacuum bag to save money?",
+      "answer": "No. Disposable synthetic and paper vacuum bags trap sub-micron dust deep inside their microscopic fiber web—shaking debris out leaves those pores clogged, restricts motor cooling airflow, and releases a concentrated cloud of allergens back into your room. Buying 8-pack or 16-pack boxes is a far safer way to lower per-bag cost."
+    },
+    {
+      "question": "How often should I replace the pre-motor filter on my Aerus Legacy Canister?",
+      "answer": "Inspect the pre-motor filter every time you finish a 4-pack of bags and replace it every 4 to 8 bag changes (or sooner if you ever experienced a collar dust leak). Clean pre-motor filtration keeps motor temperatures safe and suction strong."
+    }
+  ],
+  "relatedSlugs": [
+    "kirby-heritage-2-oem-vs-compatible-bags-review",
+    "electrolux-aerus-classic-oem-vs-compatible-bags-review",
+    "electrolux-lux-2100-oem-part-number-cross-reference",
+    "electrolux-lux-6500-oem-part-number-cross-reference"
+  ]
+}
