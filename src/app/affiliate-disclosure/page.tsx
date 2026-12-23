@@ -33,8 +33,7 @@ export default function AffiliateDisclosurePage() {
         </p>
 
         <p>
-          When you click a product comparison button or replacement bag link on {SITE_DOMAIN} (marked
-          with <code>rel=&quot;nofollow sponsored&quot;</code>) and make a qualifying purchase on
+          When you click a product comparison button or replacement bag link on {SITE_DOMAIN} and make a qualifying purchase on
           Amazon, we may receive a small referral commission at zero additional cost to you.
           Affiliate commissions never influence which OEM or compatible vacuum bags we verify as
           fitting your model.
