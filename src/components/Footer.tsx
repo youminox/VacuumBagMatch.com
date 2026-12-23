@@ -17,9 +17,15 @@ export default function Footer() {
               Independent vacuum bag compatibility cross-reference, model-plate identification
               directory, and cost-per-bag pack calculator verified against manufacturer manuals.
             </p>
-            <p className="mt-4 text-xs text-slate-400">
-              Operated by <strong className="text-slate-200">{LEGAL_OWNER.name}</strong>,{" "}
-              {LEGAL_OWNER.location}. Contact:{" "}
+            <p className="mt-4 text-xs leading-relaxed text-slate-300">
+              This website is owned by{" "}
+              <Link
+                href="/carlos-eden-lingan-borja/"
+                className="font-semibold text-white underline decoration-[#34d399]/70 underline-offset-4 transition-colors hover:text-[#34d399]"
+              >
+                CARLOS EDEN LINGAN BORJA
+              </Link>
+              . Contact:{" "}
               <a href={`mailto:${LEGAL_OWNER.email}`} className="text-[#38bdf8] hover:underline">
                 {LEGAL_OWNER.email}
               </a>
@@ -77,6 +83,11 @@ export default function Footer() {
               <li>
                 <Link href="/contact/" className="text-slate-400 hover:text-[#34d399]">
                   Legal Notice &amp; Contact
+                </Link>
+              </li>
+              <li>
+                <Link href="/carlos-eden-lingan-borja/" className="text-slate-400 hover:text-[#34d399]">
+                  Owner &amp; Publisher Profile
                 </Link>
               </li>
             </ul>

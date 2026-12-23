@@ -43,6 +43,7 @@ export async function GET(
       { loc: `${SITE_URL}/privacy-policy/`, lastmod: now, priority: "0.3" },
       { loc: `${SITE_URL}/terms-of-service/`, lastmod: now, priority: "0.3" },
       { loc: `${SITE_URL}/contact/`, lastmod: now, priority: "0.4" },
+      { loc: `${SITE_URL}/carlos-eden-lingan-borja/`, lastmod: now, priority: "0.6" },
     ];
     for (const c of CLUSTERS) {
       urls.push({ loc: `${SITE_URL}/category/${c.id}/`, lastmod: now, priority: "0.85" });
